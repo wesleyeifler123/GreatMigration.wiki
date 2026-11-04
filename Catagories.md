@@ -1,6 +1,6 @@
 1.  [Who Moved](https://wesleyeifler123.github.io/GreatMigration/#who) 
 2.  [Where](https://wesleyeifler123.github.io/GreatMigration/#where)
 3.  [Who Moved](https://wesleyeifler123.github.io/GreatMigration/#who) 
-4.  [Why(https://wesleyeifler123.github.io/GreatMigration/#why) 
+4.  [Why] (https://wesleyeifler123.github.io/GreatMigration/#why) 
 5.  [The Journey](https://wesleyeifler123.github.io/GreatMigration/#journey) 
 6.  [Life After Moving](https://wesleyeifler123.github.io/GreatMigration/#life-after)  
